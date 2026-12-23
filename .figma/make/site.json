@@ -1,0 +1,10 @@
+{
+  "description": "Explore curated homes, view detailed property listings, and connect with trusted real estate professionals to find a home that fits your lifestyle.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
